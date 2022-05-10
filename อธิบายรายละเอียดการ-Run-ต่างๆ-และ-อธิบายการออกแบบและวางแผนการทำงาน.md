@@ -30,3 +30,7 @@
 | Case No. | Case Name | Case description | Input | Expected result | Test result |
 | :--: | :----: | :-------:  | :---: | :-----: | :--: |
 | 1 | ผู้ใช้เลือก คณะ | เลือกคณะที่ต้องการจาก Dropdown  | {เทคโนโลยีสารสนเทศ} | แสดงหลักสูตรที่คณะ เทคโนโลยีสารสนเทศ เปิดสอน | :heavy_check_mark:  |
+
+***
+
+# วิธีการ Run
