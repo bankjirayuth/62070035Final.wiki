@@ -5,6 +5,7 @@
 3. เปิดดูที่ [http://localhost:3001/](http://localhost:3001/)
 4. เปิดดูจำนวนการเรียกใช้ servie back end ด้วย Prometheus ที่ [http://localhost:9464/metrics](http://localhost:9464/metrics)
 ทุกๆครั้งที่เปลี่ยนกดคณะจำนวนจะเพิ่ม
+5.ถ้าหากต้องการเช็ค Prometheus ไปที่ [http://localhost:9090/targets](http://localhost:9090/targets) 
 
 ***
 
