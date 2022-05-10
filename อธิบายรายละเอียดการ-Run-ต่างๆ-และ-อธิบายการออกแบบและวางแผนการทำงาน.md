@@ -1,5 +1,7 @@
+
+
+
 # วิธีการ Run
-**เลือกทำ Feature ค้นหาหลักสูตร|ปริญญาโท - โดยค้นหาด้วย 'คณะ'**
 1. clone project
 2. Run command => `docker compose up -d`
 3. เปิดดูที่ [http://localhost:3001/](http://localhost:3001/)
@@ -10,7 +12,7 @@
 ***
 
 # อธิบายการออกแบบและวางแผนการทำงาน
-
+**เลือกทำ Feature ค้นหาหลักสูตร|ปริญญาโท - โดยค้นหาด้วย 'คณะ'**
 ## แบ่ง Task การทำงาน โดยใช้ Notion
 [See all tasks](https://branched-maple-c4a.notion.site/26d8ecc8b65f4243b15b8ffaa2b03b6b?v=dc09cfab376543448d55934f2cb961db)
 
