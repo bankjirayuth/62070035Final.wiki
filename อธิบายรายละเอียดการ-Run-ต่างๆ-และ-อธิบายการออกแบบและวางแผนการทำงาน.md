@@ -1,15 +1,9 @@
 # อธิบายการออกแบบและวางแผนการทำงาน
 ### เลือกทำ Feature ค้นหาหลักสูตร|ปริญญาโท - โดยค้นหาด้วย 'คณะ'
 1. กำหนดเป้าหมายของการพัฒนาว่าอยากจะให้ซอฟต์แวร์ที่สร้างทำอะไรได้บ้าง ในที่นี้กำหนดให้สามารถค้นหาหลักสูตรได้ด้วยการระบุ 'คณะ'
-2. แบ่ง Task การทำงาน โดยใช้ Notion ได้แก่
-> 1. Design Frontend 
-> 1. Design Backend
-> 1. Design acceptance test
-> 1. Design test level
-> 1. Develop Frontend with React
-> 1. Develop Backend with Node.js (express)
-> 1. Testing Frontend (Unit testing, Component testing)
-> 1. ทำ Dockerfile
+2. แบ่ง Task การทำงาน โดยใช้ Notion
+[See all tasks](https://www.notion.so/26d8ecc8b65f4243b15b8ffaa2b03b6b?v=dc09cfab376543448d55934f2cb961db)
+
 
 3. กำหนด User Flow
 > 1. ผู้ใช้เข้าหน้า Website
@@ -22,3 +16,8 @@
 > 1. Website แสดงหน้าตาโดยมี หัวข้อ`ค้นหาหลักสูตรที่เปิด` และ Dropdown box ที่มี label เขียนว่า `ค้นหาด้วย คณะ`
 > 1. เมื่อคลิก Dropdown box จะแสดงรายชื่อคณะที่มี
 > 1. เมื่อผู้ใช้เลือกคณะที่ต้องการดูหลักสูตร Web จะแสดง หลักสูตรที่คณะนั้นเปิดสอน
+
+## Acceptance Test
+| Case No. | Case Name | Case description | Input | Expected result | Test result |
+| :--: | :----: | :-------:  | :---: | :-----: | :--: |
+| 1 | ผู้ใช้เลือก คณะ | เลือกคณะที่ต้องการจาก Dropdown  | {เทคโนโลยีสารสนเทศ} | แสดงหลักสูตรที่คณะ เทคโนโลยีสารสนเทศ เปิดสอน | :heavy_check_mark:  |
