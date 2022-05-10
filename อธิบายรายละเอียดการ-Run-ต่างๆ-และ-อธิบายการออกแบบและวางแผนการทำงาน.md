@@ -3,6 +3,8 @@
 1. clone project
 2. Run command => `docker compose up -d`
 3. เปิดดูที่ [http://localhost:3001/](http://localhost:3001/)
+4. เปิดดูจำนวนการเรียกใช้ servie back end ด้วย Prometheus ที่ [http://localhost:9464/metrics](http://localhost:9464/metrics)
+ทุกๆครั้งที่เปลี่ยนกดคณะจำนวนจะเพิ่ม
 
 ***
 
