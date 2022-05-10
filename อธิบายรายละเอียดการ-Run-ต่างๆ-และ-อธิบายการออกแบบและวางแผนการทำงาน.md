@@ -14,8 +14,17 @@
 
 4. กำหนด UI Flow
 > 1. Website แสดงหน้าตาโดยมี หัวข้อ`ค้นหาหลักสูตร|ปริญญาโท` และ Dropdown box ที่มี label เขียนว่า `ค้นหาด้วย คณะ`
-> 1. เมื่อคลิก Dropdown box จะแสดงรายชื่อคณะที่มี
-> 1. เมื่อผู้ใช้เลือกคณะที่ต้องการดูหลักสูตร Web จะแสดงหัวข้อ `ผลการค้นหา` และหลักสูตรที่คณะนั้นเปิดสอน
+![1](https://media.discordapp.net/attachments/779389738796449842/973515202337308672/unknown.png)
+
+***
+> 2. เมื่อคลิก Dropdown box จะแสดงรายชื่อคณะที่มี
+
+![2](https://media.discordapp.net/attachments/779389738796449842/973515376149299210/unknown.png)
+
+***
+
+> 3. เมื่อผู้ใช้เลือกคณะที่ต้องการดูหลักสูตร Web จะแสดงหัวข้อ `ผลการค้นหา` และหลักสูตรที่คณะนั้นเปิดสอน
+![3](https://media.discordapp.net/attachments/779389738796449842/973515462057017354/unknown.png?width=769&height=676)
 
 ## Acceptance Test
 | Case No. | Case Name | Case description | Input | Expected result | Test result |
