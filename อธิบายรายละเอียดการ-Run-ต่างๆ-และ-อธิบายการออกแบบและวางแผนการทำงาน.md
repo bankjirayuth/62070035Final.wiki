@@ -4,10 +4,13 @@
 2. แบ่ง Task การทำงาน โดยใช้ Notion ได้แก่
 > 1. Design Frontend 
 > 1. Design Backend
+> 1. Design acceptance test
+> 1. Design test level
 > 1. Develop Frontend with React
 > 1. Develop Backend with Node.js (express)
 > 1. Testing Frontend (Unit testing, Component testing)
 > 1. ทำ Dockerfile
+
 3. กำหนด User Flow
 > 1. ผู้ใช้เข้าหน้า Website
 > 1. ผู้ใช้จะเห็นหัวข้อ `ค้นหาหลักสูตรที่เปิด` และ Dropdown box
